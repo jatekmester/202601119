@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Aszinkron Feladatok</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card">
+        <h2><div class="icon-circle"></div> Gomb események - Aszinkron művelet</h2>
+        
+        <button id="actionBtn" class="btn-primary">Kattints ide!</button>
+
+        <div id="statusBox" class="message-box" style="display: none;"></div>
+
+        <div class="counter">Kattintások száma: <span id="clickCounter">0</span></div>
+    </div>
+
+    <div class="card">
+        <h2>Regisztráció (Aszinkron ellenőrzés)</h2>
+        <form id="regForm">
+            <div class="form-group">
+                <label for="username">Felhasználónév:</label>
+                <input type="text" id="username" required placeholder="pl. admin">
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" required placeholder="pelda@email.com">
+            </div>
+
+            <button type="submit" id="regBtn" class="btn-primary">Regisztráció</button>
+        </form>
+        <div id="regStatus" class="message-box" style="display: none;"></div>
+    </div>
+
+    <!-- Szkriptek betöltése -->
+    <script src="3.js"></script>
+    <script src="6.js"></script>
+</body>
+</html>

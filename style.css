@@ -1,0 +1,104 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    padding: 40px 20px;
+    margin: 0;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+}
+
+h2 {
+    color: #333;
+    margin-top: 0;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    font-size: 1.4rem;
+}
+
+.icon-circle {
+    width: 24px;
+    height: 24px;
+    background: #9589a3;
+    border-radius: 50%;
+    border: 2px solid #555;
+}
+
+.btn-primary {
+    background-color: #4caf50;
+    color: white;
+    padding: 12px 28px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    transition: background 0.2s;
+}
+
+.btn-primary:hover {
+    background-color: #45a049;
+}
+
+.btn-disabled {
+    background-color: #cccccc;
+    color: #777777;
+    cursor: not-allowed;
+}
+
+.message-box {
+    margin: 20px 0;
+    padding: 15px;
+    border-radius: 6px;
+    font-size: 14px;
+    line-height: 1.4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 60px;
+}
+
+/* Állapot színek */
+.waiting { background-color: #fff3cd; border: 1px solid #ffeeba; color: #856404; }
+.success { background-color: #d4edda; border: 1px solid #c3e6cb; color: #155724; }
+.error { background-color: #f8d7da; border: 1px solid #f5c6cb; color: #721c24; }
+
+.counter {
+    margin-top: 15px;
+    color: #666;
+    font-size: 14px;
+}
+
+/* Form elemek */
+.form-group {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #444;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
